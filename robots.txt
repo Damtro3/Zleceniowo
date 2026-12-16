@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://damtro3.github.io/fachowiecPROSite/sitemap.xml
