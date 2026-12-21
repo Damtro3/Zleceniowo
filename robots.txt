@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://damtro3.github.io/Zleceniowo/sitemap.xml
+Sitemap: https://zleceniowoapp.pl/sitemap.xml
